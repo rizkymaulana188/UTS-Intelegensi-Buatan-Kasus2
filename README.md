@@ -1,4 +1,4 @@
-# Diagnosis Kanker Payudara (Ganas vs Jinak) - Klasifikasi dengan scikit-learn, joblib, dan Streamlit
+# Diagnosis Kanker Payudara - Klasifikasi dengan scikit-learn, joblib, dan Streamlit
 
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-pipeline-orange)
@@ -10,8 +10,8 @@ Proyek **Ujian Tengah Semester Intelegensi Buatan** (Universitas Teknologi Bandu
 
 | | |
 |---|---|
-| Nama | _isi nama_ |
-| NIM | _isi NIM_ |
+| Nama | _Rizky Maulana_ |
+| NIM | _24552011345_ |
 | Mata kuliah | Intelegensi Buatan (3 SKS) |
 | Dosen | Muhammad Ikhwan Fathulloh, S.Kom. |
 
