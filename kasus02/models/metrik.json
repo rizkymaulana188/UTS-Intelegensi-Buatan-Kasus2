@@ -1,0 +1,61 @@
+{
+  "model": "LogReg + PCA",
+  "threshold": 0.29,
+  "cv": {
+    "LogReg + buang korelasi": {
+      "recall": 0.9588235294117646,
+      "precision": 0.9768067226890758,
+      "f1": 0.9673237980860991,
+      "roc_auc": 0.9958720330237358
+    },
+    "LogReg + PCA": {
+      "recall": 0.9705882352941175,
+      "precision": 0.9653781512605042,
+      "f1": 0.9678589151429554,
+      "roc_auc": 0.9961816305469556
+    },
+    "RandomForest + buang korelasi": {
+      "recall": 0.9352941176470587,
+      "precision": 0.9696969696969697,
+      "f1": 0.951963260619977,
+      "roc_auc": 0.9907120743034057
+    },
+    "RandomForest (semua fitur)": {
+      "recall": 0.9588235294117646,
+      "precision": 0.9480290297937357,
+      "f1": 0.9531882422014879,
+      "roc_auc": 0.9910732714138287
+    }
+  },
+  "test": {
+    "recall_ganas": 0.9761904761904762,
+    "precision_ganas": 0.9534883720930233,
+    "f1_ganas": 0.9647058823529412,
+    "roc_auc": 0.9970238095238095,
+    "pr_auc": 0.9953356697188235,
+    "confusion_matrix": [
+      [
+        70,
+        2
+      ],
+      [
+        1,
+        41
+      ]
+    ],
+    "urutan_kelas": [
+      "Jinak",
+      "Ganas"
+    ],
+    "n_train": 455,
+    "n_test": 114
+  },
+  "audit": {
+    "bentuk": "(569, 31)",
+    "duplikat": "0",
+    "missing_total": "0",
+    "tipe_data": "{'float64': 30, 'str': 1}",
+    "nilai_<=0_pada_fitur_ukuran": "0",
+    "distribusi_target": "{'Jinak': 357, 'Ganas': 212}"
+  }
+}
