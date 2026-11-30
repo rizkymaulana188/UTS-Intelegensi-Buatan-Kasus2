@@ -4,7 +4,7 @@ Proyek UTS **Intelegensi Buatan** (Universitas Teknologi Bandung, TIF RM 23A) - 
 
 > Proyek ini untuk keperluan belajar, bukan alat diagnosis klinis.
 
-**Nama:*Rizky Maulana* _isi TIF RM 23A_ | **NIM:** _isi 24552011345_
+**Nama:*Rizky Maulana* _isi TIF RM 23A_ | **NIM:** _isi 24552011345_**
 
 ## Fitur utama
 - Feature engineering dengan audit data dan fitur baru (rasio worst/mean, koefisien variasi, kebulatan, interaksi concavity)
