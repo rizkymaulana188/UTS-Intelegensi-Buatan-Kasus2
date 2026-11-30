@@ -1,10 +1,10 @@
-# Diagnosis Kanker Payudara (Ganas vs Jinak)
+# Diagnosis Kanker Payudara 
 
 Proyek UTS **Intelegensi Buatan** (Universitas Teknologi Bandung, TIF RM 23A) - Kasus 2: klasifikasi sampel jaringan payudara menjadi **Ganas** atau **Jinak** dari 30 fitur hasil pengukuran sel.
 
 > Proyek ini untuk keperluan belajar, bukan alat diagnosis klinis.
 
-**Nama:** _isi nama_ | **NIM:** _isi NIM_
+**Nama:*Rizky Maulana* _isi TIF RM 23A_ | **NIM:** _isi 24552011345_
 
 ## Fitur utama
 - Feature engineering dengan audit data dan fitur baru (rasio worst/mean, koefisien variasi, kebulatan, interaksi concavity)
