@@ -14,6 +14,7 @@ Proyek **Ujian Tengah Semester Intelegensi Buatan** (Universitas Teknologi Bandu
 | NIM | _24552011345_ |
 | Mata kuliah | Intelegensi Buatan (3 SKS) |
 | Dosen | Muhammad Ikhwan Fathulloh, S.Kom. |
+| Kasus | Kasus 2 (jumlah digit NIM = 32, 26 mod 10 = 2) |
 
 ## Daftar Isi
 1. [Ringkasan hasil](#ringkasan-hasil)
